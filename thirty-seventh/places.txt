@@ -156,6 +156,7 @@ Haaltrean
 Bergen-op-Zoom
 Bergen-op Zoom
 Cork
+Cove of Cork
 Middleton
 Bordeaux
 North America
@@ -265,3 +266,4 @@ the village of Contich, near Malines,
 Contich
 Malines
 Monkstown
+Burlington
